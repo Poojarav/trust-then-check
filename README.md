@@ -1,6 +1,6 @@
 # Trust, Then Check
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762229.svg)](https://doi.org/10.5281/zenodo.24762229) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25433963.svg)](https://doi.org/10.5281/zenodo.25433963) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
 **A free, open framework for working safely with AI coding agents.** Written for students, vibe coders and anyone building software with an agent, including people with no security or engineering background.
 
@@ -61,7 +61,7 @@ The framework includes a first-week worksheet, a grading rubric and an optional 
 
 ## Cite
 
-Ravichandra, P. (2026). *Trust, Then Check: A framework for working safely with AI coding agents* (Version 1.1). Zenodo.
+Ravichandra, P. (2026). *Trust, Then Check: A framework for working safely with AI coding agents* (Version 1.1). Zenodo. https://doi.org/10.5281/zenodo.25433963
 
 GitHub's "Cite this repository" button gives other citation formats.
 
