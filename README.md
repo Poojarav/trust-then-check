@@ -42,7 +42,7 @@ Graded levels of delegation are long-standing management practice. What this fra
 
 | File | What it is |
 | --- | --- |
-| [Full framework (PDF)](docs/Delegate-Then-Verify-v1.0.pdf) | The framework, rating guide, worksheet, instructor guide and references (v1.0, under its former title) |
+| [Full framework (PDF)](docs/Trust-Then-Check-v1.1.pdf) | The framework, rating guide, worksheet, instructor guide and references |
 | [CHEATSHEET.md](CHEATSHEET.md) | Everything on one page |
 | [learn/](learn/) | Five-minute beginner guides, including step-by-step fixes |
 | [prompts/](prompts/) | Copy-paste prompts for setting rungs and the end-of-day report card |
