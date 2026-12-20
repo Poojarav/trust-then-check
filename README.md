@@ -1,14 +1,16 @@
-# Delegate, Then Verify
+# Trust, Then Check
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762229.svg)](https://doi.org/10.5281/zenodo.24762229) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
 **A free, open framework for working safely with AI coding agents.** Written for students, vibe coders and anyone building software with an agent, including people with no security or engineering background.
 
+*Formerly titled Delegate, Then Verify (v1.0). Renamed to avoid confusion with an unrelated book that uses that title.*
+
 AI agents now let almost anyone build software. But today's agents are not secure by default: they install code, run commands and read files with whatever access they are given, and they report success whether or not it is true. Until agents are secure by default, the people using them need a simple habit for staying in control. This framework is that habit.
 
 It answers two questions every day:
 
-- **How much should I let my agent decide?** You set a rung on the **Delegation Ladder** for each kind of decision, on your own or from the agent's recommendation, and change it at any time.
+- **How much should I trust my agent to decide?** You set one of **five levels of delegation** (rungs) for each kind of decision, on your own or from the agent's recommendation, and change it at any time.
 - **What did it actually do?** At the end of the day the agent builds a **report card** from your project's own records: what it brought in, green, yellow or red for each area, what to tighten and exactly how, and which rung each decision should sit at. Every dependency it adds goes into an **agent provenance record**.
 
 ## Quick start: five minutes a day
@@ -22,7 +24,7 @@ No security tools are required to start. The checks use free, public websites.
 
 **New to security?** Start with the [one-page cheat sheet](CHEATSHEET.md), then the five-minute [beginner guides](learn/): what your agent depends on, what a vulnerability means, how to tell if a package is real, how to keep secrets safe, and what to do when the report card shows red.
 
-## The Delegation Ladder
+## Five levels of delegation
 
 | Rung | The agent | What you keep | Coding example |
 | --- | --- | --- | --- |
@@ -34,11 +36,13 @@ No security tools are required to start. The checks use free, public websites.
 
 **Rule of thumb:** the higher the blast radius, the lower the rung. Adding a new dependency is high blast radius by default.
 
+Graded levels of delegation are long-standing management practice. What this framework adds is the check: setting a level per decision, then comparing the agent's report against records it did not write.
+
 ## What's in this repository
 
 | File | What it is |
 | --- | --- |
-| [Full framework (PDF)](docs/Delegate-Then-Verify-v1.0.pdf) | The framework, rating guide, worksheet, instructor guide and references |
+| [Full framework (PDF)](docs/Delegate-Then-Verify-v1.0.pdf) | The framework, rating guide, worksheet, instructor guide and references (v1.0, under its former title) |
 | [CHEATSHEET.md](CHEATSHEET.md) | Everything on one page |
 | [learn/](learn/) | Five-minute beginner guides, including step-by-step fixes |
 | [prompts/](prompts/) | Copy-paste prompts for setting rungs and the end-of-day report card |
@@ -57,7 +61,7 @@ The framework includes a first-week worksheet, a grading rubric and an optional 
 
 ## Cite
 
-Ravichandra, P. (2026). *Delegate, Then Verify: A framework for working safely with AI coding agents* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.24762229
+Ravichandra, P. (2026). *Trust, Then Check: A framework for working safely with AI coding agents* (Version 1.1). Zenodo.
 
 GitHub's "Cite this repository" button gives other citation formats.
 
@@ -65,4 +69,4 @@ GitHub's "Cite this repository" button gives other citation formats.
 
 [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Use it, adapt it and share it, with attribution.
 
-The Delegation Ladder was first described in the author's book chapter *From Chatbots to Agents* (forthcoming).
+This version of the five levels was first written up in the author's book chapter *From Chatbots to Agents* (forthcoming).
