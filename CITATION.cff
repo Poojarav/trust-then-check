@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this framework, please cite it as below."
 title: "Trust, Then Check: A Framework for Working Safely with AI Coding Agents"
-version: "1.1"
+version: "1.1.1"
 date-released: 2026-12-19
-doi: 10.5281/zenodo.25433963
+doi: 10.5281/zenodo.25434397
 license: CC-BY-4.0
 repository-code: "https://github.com/Poojarav/trust-then-check"
 authors:

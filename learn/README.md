@@ -1,6 +1,6 @@
 # Learn the basics
 
-You do not need a security background to use Delegate, Then Verify. These short pages explain the words the report card uses and what to do about them. Each takes about five minutes.
+You do not need a security background to use Trust, Then Check. These short pages explain the words the report card uses and what to do about them. Each takes about five minutes.
 
 | Page | Read it when |
 | --- | --- |

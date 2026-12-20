@@ -1,4 +1,4 @@
-# Delegate, Then Verify: one-page cheat sheet
+# Trust, Then Check: one-page cheat sheet
 
 **Agents are not secure by default. Stay in control with five minutes a day.**
 
