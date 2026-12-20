@@ -1,10 +1,11 @@
 {
-  "title": "Delegate, Then Verify: A Framework for Working Safely with AI Coding Agents",
+  "title": "Trust, Then Check: A Framework for Working Safely with AI Coding Agents",
   "upload_type": "publication",
   "publication_type": "report",
-  "description": "<p>Delegate, Then Verify is a free, open framework for anyone building software with an AI coding agent, including people with no security or engineering background. Users set a rung on the Delegation Ladder for each kind of decision the agent makes, on their own or from the agent's recommendation, and can change it at any time. At the end of each day the agent builds a report card from the project's own records (lockfile and git changes, commands run): what it brought in, a green, yellow or red rating for each area, what to tighten and exactly how, and which rung each decision should sit at. Every dependency an agent adds is logged in an agent provenance record. Includes copy-paste prompts, a rating guide, beginner guides, a one-page cheat sheet, a first-week worksheet and an instructor guide.</p>",
-  "creators": [{"name": "Ravichandra, Pooja"}],
+  "description": "<p>Trust, Then Check is a free, open framework for anyone building software with an AI coding agent, including people with no security or engineering background. Users set one of five levels of delegation for each kind of decision the agent makes, on their own or from the agent's recommendation, and can change it at any time. At the end of each day the agent builds a report card from the project's own records (lockfile and git changes, commands run): what it brought in, a green, yellow or red rating for each area, what to tighten and exactly how, and which level each decision should sit at. Every dependency an agent adds is logged in an agent provenance record. Includes copy-paste prompts, a rating guide, beginner guides, a one-page cheat sheet, a first-week worksheet and an instructor guide.</p>",
+  "notes": "Formerly titled Delegate, Then Verify (v1.0). Renamed to avoid confusion with an unrelated book that uses that title.",
+  "creators": [{"name": "Ravichandra, Pooja", "orcid": "0009-0009-9495-7260"}],
   "license": "cc-by-4.0",
   "keywords": ["AI agents", "coding agents", "software supply chain security", "delegation", "least agency", "security education", "SBOM", "vibe coding"],
-  "version": "1.0"
+  "version": "1.1"
 }
